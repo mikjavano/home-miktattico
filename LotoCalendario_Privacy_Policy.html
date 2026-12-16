@@ -174,109 +174,89 @@ background-attachment: fixed;"
 				
 			</td>	
 			<!-- ************************************************[ COLONNA 1 ]****************************************** -->
-			<td 
-			align="margin-left"
-			style="witdth: 35%; 
-			vertical-align: top;
-			border: 1px solid rgba(41, 128, 185, 0.3);
-			"
-			>
-				
-				<div id="paragrafo-guida-inizio" class="guida-step">
-					<div class="guida-step"				
-						<div class="testo-spiegazione">
-							<h2 style="color: #4CAF50; margin-top: 0;">Loto Calendario - Release 3 (Aptoide Edition)</h2>
-							
-								<hr>	
-								<h3>📌 Descrizione Generale</h3>
-								<hr>	
-									<p>Loto Calendario è un'applicazione avanzata personalizzabile, progettata </p>
-									<p>per gestire appuntamenti, impegni, attività lavorative, scolastiche ecc... .</p>
-									<p>L'applicazione e' progettata per garantire efficienza e rapidità nell'uso</p>
-									<p>pratico dell'utente e offre un'interfaccia utente nativa, ottimizzata per </p>
-									<p>schermi di varie dimensioni (smartphone e tablet).</p>
-								<hr>	
-								<h3>🔒 Informativa sulla Privacy e Gestione dei Dati (loto-calendario-privacy)</h3>
-									<hr>
-									<p><b>Ultimo aggiornamento: 28 Ottobre 2026</b></p>
+<td
+	align="left"
+	style="width: 35%;
+	vertical-align: top;
+	border: 1px solid rgba(41, 128, 185, 0.3);"
+>
+	<div id="paragrafo-guida-inizio" class="guida-step">
+		<div class="guida-step">
+			<div class="testo-spiegazione">
+				<h2 style="color: #4CAF50; margin-top: 0;">Loto Calendario - Release 4.0 (Aptoide Edition)</h2>
+				<p>
+					<b>Ultimo aggiornamento:</b> 14 Dicembre 2026<br>
+					<b>Build / Versione:</b> 4.0 (versionCode 4)<br>
+					<b>Metriche di sviluppo:</b> 615 giorni lavorati — 5526 ore lavorate
+				</p>
 
-									<p>&nbsp;&nbsp;&nbsp;&nbsp;La presente informativa descrive le modalità di gestione dell'applicazione </p>
-									<p>&nbsp;&nbsp;&nbsp;&nbsp;LotoCalendario in merito alla privacy e al trattamento dei dati degli utenti:</p>
-									<p><b>1- 	Raccolta dei Dati Personali:</b></p> 
-										
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;L'applicazione NON raccoglie, NON memorizza, </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;NON registra e NON trasmette alcun dato personale dell'utente verso server </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;esterni, cloud di terze parti o soggetti terzi.</p>
-									<p><b>2- Gestione dei Dati Locali (Memoria Interna ed Esterna): </b></p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;L'applicazione memorizza le informazioni riguardanti gli incarichi, gli </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;appuntamenti o altre note inserite dall'utente esclusivamente in locale. </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Tali dati risiedono nella directory interna di installazione o, per espresso </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;e volontario volere dell'utente, su unità di memoria esterne </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;(come Flash Drive USB o schede SD) gestite tramite il File Manager integrato</p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;per operazioni di backup, esportazione o importazione.</p>
-									<p><b>3-  Sicurezza: Poiché gli incarichi creati dall'utente sono salvati internamente</b> </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;nella directory di installazione della applicazione stessa in una directory </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;di default, in locale, il livello di sicurezza dei dati inseriti è elevato </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;ed è protetto direttamente dalle politiche di isolamento del sistema operativo </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Android.	</p>
-								<hr>
-								<h3>🛡️ Dettaglio Permessi e Autorizzazioni (AndroidManifest.xml)</h3>
-								<hr>
-									<p>&nbsp;&nbsp;&nbsp;&nbsp;Per soddisfare i requisiti dei comitati di revisione e garantire la massima </p>
-									<p>&nbsp;&nbsp;&nbsp;&nbsp;trasparenza, si specificano di seguito i motivi per cui l'applicazione richiede </p>
-									<p>&nbsp;&nbsp;&nbsp;&nbsp;le seguenti autorizzazioni di sistema:</p>
-								
-									<p><b>1.  Gestione della Memoria e Storage </b></p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;(MANAGE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE) </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Scopo: L'applicazione include un modulo File Manager proprietario </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;(Salva con nome / Apri file con nome).</p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;**Utilizzo: ** 1 Consentire all'utente di salvare in autonomia appuntamenti </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;creati o copie di appuntamenti esistenti all'interno della applicazione, in </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;directory esterne o memorie rimovibili. ** 2 Consentire all'utente di leggere </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;file di testo esterni(contenenti appuntamenti o note) direttamente tramite </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;il File Manager integrato nell'applicazione.</p>
-									<p><b>2.  Dispositivi di Archiviazione Esterni (USB_PERMISSION) Scopo: </b></p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Interfacciamento con chiavette USB e unità Flash collegate tramite supporto </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;USB TYPE-C.</p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Utilizzo: </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Permettere il salvataggio diretto o la lettura di file di testo da dispositivi </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;USB fisici esterni.</p>
-									<p><b>3. Connettività e Browser (INTERNET, Queries ACTION_VIEW / BROWSABLE) Scopo: </b></p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Fruizione della documentazione e supporto utente online (Guida Online).</p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Utilizzo: L'autorizzazione INTERNET e la dichiarazione delle <queries> </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;consentono di lanciare in modo sicuro il browser predefinito di sistema via</p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Intent quando l'utente seleziona l'opzione "Guida via Internet" all'interno del </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;dialog delle guide. L'app non usa la rete per inviare dati o telemetria.</p>
-									<hr>	
-								<h3>⌛  Changelog e storico Aggiornamenti </h3>
-									<p><b>1-  Release precedente: </b></p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;rimozione della richiesta di permissione: 
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;uses-permission android:name="com.android.vending.BILLING". </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Dimenticata e non utilizzata in Loto Calendario Version 1.1 precedente e del </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;tutto inutile anche in Loto Calendario Version 1.2.</p>
-									<p><b>2-  Miglioramento della comunicazione con l'utente</b> con l'inserimento di un nuovo </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;Dialog interattivo per facilitare l'accesso alla guida online sul sito </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;internet e alla guida ristretta e veloce interna a Loto calendario.</p>
-									<p><b>3-  Rimozione Librerie Orfane: </b>Eseguita una bonifica approfondita del codice </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;sorgente con l'eliminazione delle chiamate a librerie orfane e la rimozione </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;di riferimenti obsoleti all'interno delle classi, alleggerendo l' architettura </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;complessiva.</p>
-									<p><b>4-  Pulizia dei Log: </b>Rimozione dei Log di debug superflui per garantire performance </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;piu veloci durante l'uso dell'applicazione.</p>
-									<p><b>5-  Ottimizzazione visiva del File Manager Integrato: </b>Sistemata l'interfaccia e </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;la disposizione dei comandi ( come i pulsanti copia/incolla che di fatto non </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;sono funzionanti ) evitando la visualizzazione di pulsanti in fase di sviluppo </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;e risolvendo un problema di allineamento per cui alcuni comandi venivano tagliati </p>
-										<p>&nbsp;&nbsp;&nbsp;&nbsp;fuori dallo schermo sui dispositivi con risoluzioni particolari.</p>
-									<hr>	
-								<p>Documentazione e specifiche tecniche aggiornate in conformità con il rilascio della </p>
-								<p><b>versione 3.0</b> del pacchetto software Loto Calendario.</p>
+				<hr>
+				<h3>📌 Descrizione Generale</h3>
+				<hr>
+				<p>
+					Loto Calendario è un'applicazione avanzata personalizzabile, progettata per gestire appuntamenti, impegni, attività lavorative, scolastiche e note. L'applicazione è progettata per garantire efficienza e rapidità nell'uso pratico e offre un'interfaccia utente nativa ottimizzata per schermi di varie dimensioni (smartphone e tablet).
+				</p>
 
-						</div>										
-					</div>
-				</div>
-				
-			</td>	
+				<hr>
+				<h3>🔒 Informativa sulla Privacy e Gestione dei Dati (loto-calendario-privacy)</h3>
+				<hr>
+				<p><b>Ultimo aggiornamento: 14 Dicembre 2026</b></p>
+				<p>
+					La presente informativa descrive le modalità di gestione dell'applicazione LotoCalendario in merito alla privacy e al trattamento dei dati degli utenti:
+				</p>
+				<p>
+					<b>1. Raccolta dei Dati Personali:</b> L'applicazione NON raccoglie, NON memorizza, NON registra e NON trasmette alcun dato personale dell'utente verso server esterni, cloud di terze parti o soggetti terzi.
+				</p>
+				<p>
+					<b>2. Condivisione con Terze Parti:</b> Nessun dato dell'utente viene venduto, ceduto o condiviso con servizi analitici o pubblicitari di terze parti.
+				</p>
+				<p>
+					<b>3. Gestione dei Dati Locali e Selezione File:</b> L'applicazione memorizza le informazioni riguardanti incarichi, appuntamenti o note inserite dall'utente esclusivamente in locale nella directory interna dell'app. Quando l'utente sceglie di aprire un file esterno per portarlo dentro o di esportare/salvare con nome all'esterno tramite la procedura guidata, l'operazione passa attraverso i meccanismi standard del sistema Android (come il file manager di sistema), senza richiedere permessi estesi di memoria o il vecchio file manager integrato.
+				</p>
+				<p>
+					<b>4. Sicurezza:</b> Poiché gli incarichi creati dall'utente sono salvati in locale all'interno dell'applicazione, i dati restano protetti dalle politiche di isolamento del sistema operativo Android.
+				</p>
+
+				<hr>
+				<h3>🛡️ Dettaglio Permessi e Dichiarazioni (AndroidManifest.xml)</h3>
+				<hr>
+				<p>
+					Per garantire trasparenza in fase di revisione, di seguito è riportato l'elenco effettivo delle autorizzazioni e dichiarazioni presenti nell'AndroidManifest.xml della versione 4.0:
+				</p>
+				<p>
+					<b>1. Connettività e Browser (INTERNET, &lt;queries&gt; con ACTION_VIEW / BROWSABLE / https)</b><br>
+					- <b>Scopo:</b> Apertura della documentazione e supporto utente online (Guida Online).<br>
+					- <b>Utilizzo:</b> Permette di aprire in modo sicuro il browser predefinito di sistema tramite Intent quando l'utente sceglie l'opzione di guida online. L'applicazione non utilizza la rete per inviare dati personali o telemetria.
+				</p>
+				<p>
+					<b>2. Rimozione vecchie autorizzazioni di archiviazione / USB:</b><br>
+					Nella versione 4.0 non sono più dichiarate MANAGE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE né USB_PERMISSION, in quanto il vecchio modulo di file manager integrato è stato eliminato e non viene più utilizzato.
+				</p>
+
+				<hr>
+				<h3>⌛ Changelog e Storico Aggiornamenti</h3>
+				<hr>
+				<p><b>1. Release 4.0 (versionCode 4 — 14 Dicembre 2026):</b></p>
+				<ul>
+					<li>Nuovo namespace/package <code>loto.calendario.bauletto.lotocalendario</code> e allineamento dei metadati nel manifest (LAST_UPDATED, WORKED_DAYS, WORKED_HOURS, BUILD_VERSION).</li>
+					<li>Completamento e rifinitura del flusso Salva con nome collegato alla procedura guidata di creazione appuntamento, con passaggio dati pulito verso l'editor e rilascio/pulizia della memoria a fine operazione.</li>
+					<li>Rimozione delle autorizzazioni di memoria/storage non più necessarie (MANAGE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, USB_PERMISSION) ed eliminazione del vecchio file manager proprietario.</li>
+					<li>Bonifica dei log superflui e preparazione del pacchetto per la revisione su Aptoide.</li>
+				</ul>
+				<p><b>2. Release precedenti (storico):</b></p>
+				<ul>
+					<li>Rimozione della richiesta di permesso <code>com.android.vending.BILLING</code> dalle release precedenti e inserimento del dialog per l'accesso alla guida interna ed esterna.</li>
+					<li>Pulizia di riferimenti obsoleti, rimozione di log di debug superflui e ottimizzazioni visive e di navigazione dell'interfaccia.</li>
+				</ul>
+
+				<hr>
+				<p>
+					Documentazione e specifiche tecniche aggiornate in conformità con il rilascio della <b>Versione 4.0 (versionCode 4)</b> del pacchetto software Loto Calendario.
+				</p>
+			</div>
+		</div>
+	</div>
+</td>
 			
 		</tr>
 		
